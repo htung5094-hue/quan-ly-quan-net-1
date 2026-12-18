@@ -1,8 +1,4 @@
-﻿/* =====================================================================
-   HỆ THỐNG QUẢN LÝ QUÁN NET ANH EM - PHÂN HỆ ĐẶT ĐỒ ĂN, NƯỚC UỐNG
-   File 3/3: View, hàm, thủ tục lưu trữ, trigger (SQL Server 2017+)
-   Chạy sau 01_tao_cau_truc.sql và 02_du_lieu_mau.sql
-   ===================================================================== */
+﻿
 
 SET QUOTED_IDENTIFIER ON;
 SET ANSI_NULLS ON;
@@ -727,27 +723,3 @@ GO
 PRINT N'Đã tạo xong view, hàm, thủ tục và trigger.';
 GO
 
-/* =====================================================================
-   VÍ DỤ SỬ DỤNG (bỏ chú thích để chạy thử)
-   ---------------------------------------------------------------------
-   -- 1) Mở phiên cho khách vãng lai ở máy M05
-   DECLARE @P INT;  EXEC sp_MoPhienChoi @MaKH = NULL, @MaMay = 'M05', @MaPhien = @P OUTPUT;
-
-   -- 2) Khách đặt 1 mì tôm trứng + 2 nước suối từ máy đó
-   DECLARE @DS dbo.DanhSachMon, @D INT;
-   INSERT @DS VALUES ('MN01', 1), ('MN06', 2);
-   EXEC sp_TaoDonGoiMon @MaPhien = @P, @GhiChu = N'Ít cay', @DanhSach = @DS, @MaDon = @D OUTPUT;
-
-   -- 3) Quầy xác nhận -> giao
-   EXEC sp_CapNhatTrangThaiDon @MaDon = @D, @TrangThaiMoi = N'Đang chuẩn bị', @MaNV = 'NV03';
-   EXEC sp_CapNhatTrangThaiDon @MaDon = @D, @TrangThaiMoi = N'Đã giao',       @MaNV = 'NV03';
-
-   -- 4) Thanh toán
-   DECLARE @HD INT;
-   EXEC sp_LapHoaDon @MaPhien = @P, @MaNV = 'NV03', @MaCa = 2, @PhuongThuc = N'Tiền mặt', @MaHD = @HD OUTPUT;
-   SELECT * FROM HoaDon WHERE MaHD = @HD;  SELECT * FROM ChiTietHoaDon WHERE MaHD = @HD;
-
-   -- Báo cáo
-   EXEC sp_BaoCaoDoanhThu '2026-12-01', '2026-12-31';
-   SELECT * FROM vw_TinhTrangMay;  SELECT * FROM vw_DonCanXuLy;  SELECT * FROM vw_GoiYNhapHang;
-   ===================================================================== */
