@@ -1,9 +1,4 @@
-﻿/* =====================================================================
-   HỆ THỐNG QUẢN LÝ QUÁN NET ANH EM - PHÂN HỆ ĐẶT ĐỒ ĂN, NƯỚC UỐNG
-   File 2/3: Dữ liệu mẫu (chạy sau 01_tao_cau_truc.sql, trước file 3)
-   Lưu ý: file này chạy TRƯỚC các trigger nên dữ liệu được nhập trực tiếp,
-          tồn kho/tổng tiền đã được tính sẵn cho khớp nhau.
-   ===================================================================== */
+﻿
 
 SET QUOTED_IDENTIFIER ON;
 SET ANSI_NULLS ON;
