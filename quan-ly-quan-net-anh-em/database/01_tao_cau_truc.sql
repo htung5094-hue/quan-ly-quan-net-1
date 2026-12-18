@@ -1,8 +1,3 @@
-﻿/* =====================================================================
-   HỆ THỐNG QUẢN LÝ QUÁN NET ANH EM - PHÂN HỆ ĐẶT ĐỒ ĂN, NƯỚC UỐNG
-   File 1/3: Tạo cơ sở dữ liệu và cấu trúc bảng (SQL Server 2017+)
-   Thứ tự chạy: 01_tao_cau_truc.sql -> 02_du_lieu_mau.sql -> 03_view_ham_thutuc_trigger.sql
-   ===================================================================== */
 
 SET QUOTED_IDENTIFIER ON;
 SET ANSI_NULLS ON;
